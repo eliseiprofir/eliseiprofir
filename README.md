@@ -12,8 +12,6 @@ I'm currently looking for a role or collaboration in Python backend development.
 
 ## 🙋🏻‍♂️Contact
 * ✉️ Email me at [pro.elisei@gmail.com](mailto:pro.elisei@gmail.com)
-* 📞 Phone me at +40 747 592 366
-* 📅 Schedule a meeting [calendly.com/eliseiprofir/1hour](https://calendly.com/eliseiprofir/1hour)
 * 🤝️ Connect with me on LinkedIn: [linkedin.com/in/eliseiprofir](https://www.linkedin.com/in/eliseiprofir/)
 
 ## 📄 Here is [my CV](https://github.com/eliseiprofir/eliseiprofir/blob/main/Elisei_PROFIR_Resume.pdf) and [my project](https://github.com/eliseiprofir/budget):
